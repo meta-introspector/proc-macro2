@@ -27,4 +27,4 @@ path = "fuzz_targets/parse_token_stream.rs"
 test = false
 doc = false
 
-[workspace]
+#[workspace]
